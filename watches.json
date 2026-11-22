@@ -166,5 +166,43 @@
       "checked": "2026-10-28"
     },
     "comment": "https://elite-timepiecehk.com/products/seiko-prospex-2025-new-alpinist-collection-tealpine-caliber-6r55-spb505j1?_pos=4&_sid=a1ee17b05&_ss=r"
+  },
+  {
+    "id": 24,
+    "brand": "Seiko",
+    "collection": "Prospex Monster · Real Thai Collection",
+    "model": "SRPG55K1",
+    "style": "Diver",
+    "size": "42.4",
+    "description": "Seiko Thailand 30th anniversary limited edition inspired by Nung Talung, the shadow puppet theatre of southern Thailand. Blue gradient dial with gold-tone accents and an engraved caseback.",
+    "image": "https://www.strapseeker.com/cdn/shop/products/seikoseiko-thailand-nung-ta-lung-monster-limited-edition-anniversary-watch-srpg55k1-srpg55-srpg55k-945291.jpg?v=1733819925&width=1100",
+    "source": "https://www.seikoboutiquethailand.com/seiko-real-thai-collection/",
+    "status": "Wishlist",
+    "specs": {
+      "Movement": "Automatic · Seiko 4R36",
+      "Diameter": "42.4 mm",
+      "Thickness": "13 mm",
+      "Power reserve": "41 hours",
+      "Crystal": "Hardlex",
+      "Water resistance": "200 m",
+      "Edition size": "1,991 pieces",
+      "Release year": "2021"
+    },
+    "pros": [
+      "200 m diver with day-date display",
+      "Steel bracelet and additional blue rubber strap"
+    ],
+    "cons": [
+      "13 mm case thickness",
+      "Hardlex crystal"
+    ],
+    "specsChecked": "2026-11-22",
+    "limitedEdition": {
+      "quantity": 1991,
+      "scope": "Thailand anniversary edition",
+      "source": "https://www.timekeepershop.com/en/product/162319-149349/srpg55k1",
+      "checked": "2026-11-22"
+    },
+    "comment": ""
   }
 ]
